@@ -23,6 +23,6 @@ In Flow Builder add an Apex action named **Broker Commission Reconciliation**. S
 - 0.05, 10, 0.01 → Matched
 - 0, 101, 1 → Invalid input
 
-Includes boundary cases and a mixed batch of 200 inputs. Salesforce org execution is pending.
+Both Apex tests passed in Salesforce Developer Edition on 30 December 2026. The tests cover boundary conditions and the output order of a mixed batch of 200 inputs.
 
 Add Commission Check to a Lightning App Page with Lightning App Builder. It runs the USD example locally and does not update records.
