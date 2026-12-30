@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Commission Check">
+        <div class="slds-p-around_medium">
+            <lightning-input type="number" name="premium" label="Premium (USD)" min="0" max="100000000" step="0.01" value="40000" onchange={update}></lightning-input>
+            <lightning-input type="number" name="rate" label="Rate (%)" min="0" max="100" step="0.01" value="12" onchange={update}></lightning-input>
+            <lightning-input type="number" name="paid" label="Paid (USD)" min="0" max="100000000" step="0.01" value="4500" onchange={update}></lightning-input>
+            <p class="slds-m-top_medium" aria-live="polite">{result}</p>
+        </div>
+    </lightning-card>
+</template>
